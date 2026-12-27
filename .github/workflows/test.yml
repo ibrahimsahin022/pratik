@@ -1,0 +1,26 @@
+name: Pratik
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - name: Ekran genişliklerini kontrol et
+        run: |
+          node serve.cjs &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:47821/ -o /dev/null
+          node mobile.cjs
