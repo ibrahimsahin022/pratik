@@ -17,6 +17,7 @@
   },
   "name": "pratik",
   "private": true,
+  "allowScripts": {"esbuild": false, "tesseract.js": false},
   "scripts": {
     "build": "node build.cjs",
     "test": "node test.cjs"
