@@ -42,7 +42,10 @@ Kurulu Chrome ile `npm test`, Edge ile `node test.cjs msedge` çalıştırın. T
 ## Proje yapısı
 
 - `page.html` arayüz şablonunu ve stilleri içerir.
-- `app.js` araç kataloğunu, hesaplamaları ve dosya işlemlerini yönetir.
+- `app.js` ana ekranı, tercihleri ve araç yönlendirmesini yönetir.
+- `src/catalog.js` araç listesini, `src/ui.js` ortak arayüz işlevlerini, `src/session.js` sonuçları, geçici bağlantıları ve işlem iptalini yönetir.
+- `src/files.js`, `media.js`, `pdf.js` ve `images.js` dosya, PDF, görüntü ve OCR işlemlerini içerir. Diğer araçlar işlevlerine göre ayrı modüllerdedir.
+- `node regression.cjs` derlenmiş dosyada sayı taşmasını ve PDF sayfa sınırını çevrimdışı Chrome ile sınar.
 - `build.cjs` JavaScript, simgeler, yazı tipi, OCR verileri ve bağımlılık lisanslarını paketler.
 - `package-lock.json` bağımlılık sürümlerini sabitler.
 
