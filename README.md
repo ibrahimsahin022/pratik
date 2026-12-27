@@ -1,7 +1,5 @@
 # Pratik
 
-[![Pratik testleri](https://github.com/ibrahimsahin022/pratik/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/ibrahimsahin022/pratik/actions/workflows/test.yml)
-
 [Canlı uygulama](https://pratik-47.ibrahim-adl-1988.chatgpt.site/) · [Çevrimdışı sürüm](https://github.com/ibrahimsahin022/pratik/releases/latest) · [Kullanım kılavuzu](docs/kullanim.md)
 
 Pratik, dosya işlemleri ve iş planlaması için 87 Türkçe aracı tek bir HTML dosyasında birleştirir. 39 genel araç ve 48 sektörel çalışma tablosu tarayıcıda çalışır. Hesap veya sunucu kurulumu gerekmez.
